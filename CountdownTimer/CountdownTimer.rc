@@ -2,7 +2,7 @@
 #include <commctrl.h>
 #include "resource.h"
 
-IDI_MAIN_ICON ICON "ICO\\ShakaFHD.ico"
+IDI_MAIN_ICON ICON "ICO\\Shaka.ico"
 
 IDD_SETTINGS_DLG DIALOGEX 0, 0, 380, 380
 STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU

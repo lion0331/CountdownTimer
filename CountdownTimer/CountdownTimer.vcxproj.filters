@@ -20,6 +20,6 @@
     <ResourceCompile Include="CountdownTimer.rc" />
   </ItemGroup>
   <ItemGroup>
-    <Image Include="ICO\ShakaFHD.ico" />
+    <Image Include="ICO\Shaka.ico" />
   </ItemGroup>
 </Project>
